@@ -39,29 +39,23 @@
 }
 
 html {
-  background-color: #222222;
-}
-
-/* Pure-CSS CRT vignette */
-html::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  background: radial-gradient(ellipse at center, transparent 58%, rgba(0, 0, 0, 0.65) 100%);
-  z-index: 100000;
-  pointer-events: none;
+  background-color: #262624;
 }
 
 body {
   color: #fefefe;
-  background-color: #222222;
+  background-color: #262624;
   min-height: 100vh;
   margin: 0 auto;
   padding: 1em 0;
   box-sizing: border-box;
   animation: textShadow 1.6s infinite;
-  /* AMBER: grayscale -> sepia gives orange-brown, saturate makes it glow.
-     Tweak hue-rotate: negative = redder/orange, positive = yellower */
+}
+
+/* AMBER: grayscale -> sepia gives orange-brown, saturate makes it glow.
+   Applied to content rather than body so the #262624 background stays neutral gray.
+   Tweak hue-rotate: negative = redder/orange, positive = yellower */
+body > * {
   filter: grayscale(100%) sepia(100%) saturate(4) hue-rotate(-10deg);
 }
 
