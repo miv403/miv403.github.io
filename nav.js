@@ -3,25 +3,25 @@ class SiteNav extends HTMLElement {
     const lang = this.getAttribute('lang') === 'en' ? 'en' : 'tr';
     const root = lang === 'en' ? '../' : './';
     const currentFile = window.location.pathname.split('/').pop() || 'index.html';
-
+    
     const items = lang === 'en'
       ? [
           { label: 'home', href: './index.html', match: 'index.html' },
-          { label: 'art', href: `${root}art.html` },
+          // { label: 'art', href: `${root}art.html` },
           { label: 'github', href: 'https://github.com/miv403/' },
           { label: 'mastodon', href: 'https://defcon.social/@miv403/', rel: 'me' },
           { label: 'vikipedi', href: 'https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:403miv' },
-          { label: 'blog', href: 'https://viki403.pages.dev' },
+          { label: 'blog', href: 'https://viki.ahmetem.in' },
           { label: 'contact', href: './contact.html', match: 'contact.html' },
         ]
       : [
           { label: 'ana sayfa', href: './index.html', match: 'index.html' },
           { label: 'hakkında', href: './bio.html', match: 'bio.html' },
-          { label: 'sanatsal', href: './art.html', match: 'art.html' },
+          // { label: 'sanatsal', href: './art.html', match: 'art.html' },
           { label: 'github', href: 'https://github.com/miv403/' },
           { label: 'mastodon', href: 'https://defcon.social/@miv403/', rel: 'me' },
           { label: 'vikipedi', href: 'https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:403miv' },
-          { label: 'günlük', href: 'https://viki403.pages.dev' },
+          { label: 'günlük', href: 'https://viki.ahmetem.in' },
           { label: 'iletişim', href: './contact.html', match: 'contact.html' },
         ];
 
