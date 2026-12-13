@@ -3,24 +3,23 @@ class SiteNav extends HTMLElement {
     const lang = this.getAttribute('lang') === 'en' ? 'en' : 'tr';
     const root = lang === 'en' ? '../' : './';
     const currentFile = window.location.pathname.split('/').pop() || 'index.html';
-    
+
     const items = lang === 'en'
       ? [
           { label: 'home', href: './index.html', match: 'index.html' },
+          { label: 'about', href: './about.html', match: 'about.html' },
+          { label: 'essays', href: './essays.html', match: 'essays.html' },
           // { label: 'art', href: `${root}art.html` },
-          { label: 'github', href: 'https://github.com/miv403/' },
-          { label: 'mastodon', href: 'https://defcon.social/@miv403/', rel: 'me' },
-          { label: 'vikipedi', href: 'https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:403miv' },
+          { label: 'on www', href: './www.html', match: 'www.html' },
           { label: 'blog', href: 'https://viki.ahmetem.in' },
           { label: 'contact', href: './contact.html', match: 'contact.html' },
         ]
       : [
           { label: 'ana sayfa', href: './index.html', match: 'index.html' },
-          { label: 'hakkında', href: './bio.html', match: 'bio.html' },
+          { label: 'hakkında', href: './about.html', match: 'about.html' },
+          { label: 'denemeler', href: './essays.html', match: 'essays.html' },
           // { label: 'sanatsal', href: './art.html', match: 'art.html' },
-          { label: 'github', href: 'https://github.com/miv403/' },
-          { label: 'mastodon', href: 'https://defcon.social/@miv403/', rel: 'me' },
-          { label: 'vikipedi', href: 'https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:403miv' },
+          { label: 'genel ağda', href: './www.html', match: 'www.html' },
           { label: 'günlük', href: 'https://viki.ahmetem.in' },
           { label: 'iletişim', href: './contact.html', match: 'contact.html' },
         ];
@@ -33,12 +32,12 @@ class SiteNav extends HTMLElement {
       return `<li><a href="${item.href}"${rel}>${item.label}</a></li>`;
     }).join('\n      ');
 
-    const enTarget = currentFile === 'contact.html' ? 'contact.html' : 'index.html';
-    const trTarget = currentFile === 'contact.html' ? 'contact.html' : 'index.html';
+    const sharedEnPages = ['index.html', 'about.html', 'essays.html', 'contact.html', 'www.html'];
+    const target = sharedEnPages.includes(currentFile) ? currentFile : 'index.html';
 
     const langSwitch = lang === 'en'
-      ? `<a href="../${trTarget}">TR</a> | <b>EN</b>`
-      : `<b>TR</b> | <a href="./en/${enTarget}">EN</a>`;
+      ? `<a href="../${target}">TR</a> | <b>EN</b>`
+      : `<b>TR</b> | <a href="./en/${target}">EN</a>`;
 
     const title = lang === 'en' ? 'pages' : 'sayfalar';
 

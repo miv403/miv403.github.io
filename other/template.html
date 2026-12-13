@@ -1,51 +1,48 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="tr">
 <head>
-  <title> miv403 </title>
-  <link href="../style.css" rel="stylesheet" type="text/css">
-  <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sayfa başlığı — miv403</title>
+  <!-- Use ../style.css, ../img/favicon.ico, and ../nav.js if placing this file inside en/ -->
+  <link href="./style.css" rel="stylesheet" type="text/css">
+  <link rel="icon" type="image/x-icon" href="./img/favicon.ico">
+  <script src="./nav.js" defer></script>
 </head>
-  <body>
-    <table class="ana-table">
-      <tr class="ana-tr">
+<body>
+  <div class="layout">
+    <nav class="sidebar">
+      <!-- Use <site-nav lang="en"></site-nav> for English pages -->
+      <site-nav></site-nav>
+    </nav>
 
-        <!-- SAYFA LİSTESİ -->
+    <main class="content">
+      <h1>sayfa başlığı</h1>
+      <p>
+        Bu bir örnek paragraftır. Burada <b>kalın</b>, <i>eğik</i> ve
+        <code>satır içi kod</code> gibi temel HTML etiketlerini doğrudan kullanabilirsiniz.
+      </p>
 
-        <td class="sol-td">
-            <ul class="yazitipi">
-                <li> ana sayfa </li> 
-                <li><a class="sol-a" href="./bio.html"> hakkında </a></li>
-                <li> <a class="sol-a" href="./art.html"> sanatsal </a></li>
-                <li> <a class="sol-a" href="https://github.com/miv403/">github</a></li>
-                <li> <a class="sol-a" href="https://defcon.social/@miv403/" rel="me">mastodon</a></li>
-                <li> <a class="sol-a" href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:403miv">vikipedi</a></li>
-                <li> <a class="sol-a" href="https://viki403.pages.dev">günlük</a></li>
-                <li> <a class="sol-a" href="./contact.html"> iletişim </a> </li>
-            </ul>
-        </td>
-<!---------------------------------------------------------------------------->
-      
-        <!-- ANA SAYFA ANA BÖLÜMÜ -->
-        <td class="sag-td">
-              
-            <h1><a href="./10k.html">miv403</a></h1>
-            <p> bir diğer sayısal genel ağ bahçesi.</p>
+      <h2>alt başlık</h2>
+      <p>
+        İkinci bir paragraf ve <a href="./index.html">örnek bir bağlantı</a>.
+      </p>
 
-        </td>
-      </tr>
+      <h3>üçüncü seviye başlık</h3>
+      <ul>
+        <li>birinci liste öğesi</li>
+        <li>ikinci liste öğesi</li>
+        <li>üçüncü liste öğesi</li>
+      </ul>
 
-      <tr>
+      <blockquote>
+        Örnek bir alıntı bloğu.
+      </blockquote>
 
-        <td class="sol-td">
-           <!-- sol sütunun alt bölümü boş--> 
-        </td>
+      <hr>
 
-        <td class="sag-td">
-
-        </td>
-
-      </tr>
-    </table>
-  </body>
+      <pre><code>örnek kod bloğu</code></pre>
+    </main>
+  </div>
+</body>
 </html>
