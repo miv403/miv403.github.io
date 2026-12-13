@@ -40,7 +40,10 @@ class SiteNav extends HTMLElement {
       ? `<a href="../${trTarget}">TR</a> | <b>EN</b>`
       : `<b>TR</b> | <a href="./en/${enTarget}">EN</a>`;
 
+    const title = lang === 'en' ? 'pages' : 'sayfalar';
+
     this.innerHTML = `
+      <div class="box-title">${title}</div>
       <ul class="nav-list">
         ${listItems}
       </ul>
