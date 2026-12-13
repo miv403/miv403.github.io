@@ -30,22 +30,22 @@ class SiteNav extends HTMLElement {
         return `<li><b>${item.label}</b></li>`;
       }
       const rel = item.rel ? ` rel="${item.rel}"` : '';
-      return `<li><a class="sol-a" href="${item.href}"${rel}>${item.label}</a></li>`;
+      return `<li><a href="${item.href}"${rel}>${item.label}</a></li>`;
     }).join('\n      ');
 
     const enTarget = currentFile === 'contact.html' ? 'contact.html' : 'index.html';
     const trTarget = currentFile === 'contact.html' ? 'contact.html' : 'index.html';
 
     const langSwitch = lang === 'en'
-      ? `<a href="../${trTarget}" class="sol-a">TR</a> | <b>EN</b>`
-      : `<b>TR</b> | <a href="./en/${enTarget}" class="sol-a">EN</a>`;
+      ? `<a href="../${trTarget}">TR</a> | <b>EN</b>`
+      : `<b>TR</b> | <a href="./en/${enTarget}">EN</a>`;
 
     this.innerHTML = `
-      <ul class="yazitipi">
+      <ul class="nav-list">
         ${listItems}
       </ul>
       <div>
-        <ul class="ul-dil">
+        <ul class="lang-switch">
           <li>${langSwitch}</li>
         </ul>
       </div>

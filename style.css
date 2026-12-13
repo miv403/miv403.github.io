@@ -147,31 +147,31 @@ ul {
   list-style-type: "> ";
 }
 
-.ul-dil {
+.lang-switch {
   list-style-type: " ";
   font-family: var(--font-body);
 }
 
-.ana-table {
+.layout {
   display: flex;
   align-items: flex-start;
   text-align: left;
 }
 
-.sol-td {
+.sidebar {
   width: 150px;
   flex-shrink: 0;
 }
 
-.sag-td {
+.content {
   width: 310px;
 }
 
-.yazitipi {
+.nav-list {
   font-family: var(--font-body);
 }
 
-.monotip {
+.mono {
   font-family: "Lucida Console", Monaco, monospace;
   font-size: 14px;
 }
